@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>居思涵 · 高考加油</title>
+  <meta name="description" content="为居思涵加油！愿你笔锋所至，梦想开花。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="floating-petals" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#hero" class="nav-logo">居思涵</a>
+      <ul class="nav-links">
+        <li><a href="#countdown">倒计时</a></li>
+        <li><a href="#letter">寄语</a></li>
+        <li><a href="#subjects">各科加油</a></li>
+        <li><a href="#wishes">祝福墙</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <p class="hero-tag">2026 全国高考</p>
+        <h1 class="hero-title">
+          <span class="hero-name">居思涵</span>
+          <span class="hero-cheer">，加油！</span>
+        </h1>
+        <p class="hero-subtitle">愿你提笔从容，落笔无悔<br>所有的努力，都将在此刻绽放</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="cheerBtn">为你加油 ✨</button>
+          <a href="#letter" class="btn btn-outline">读一封信</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-avatar">
+          <div class="avatar-ring"></div>
+          <div class="avatar-inner">
+            <span class="avatar-char">思</span>
+          </div>
+        </div>
+        <div class="hero-orbit">
+          <span>笔</span><span>锋</span><span>所</span><span>至</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section id="countdown" class="section countdown-section">
+      <div class="container">
+        <h2 class="section-title">距离高考</h2>
+        <p class="section-desc">每一天的积累，都是通往梦想的阶梯</p>
+        <div class="countdown" id="countdown">
+          <div class="countdown-item">
+            <span class="countdown-num" id="days">--</span>
+            <span class="countdown-label">天</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="hours">--</span>
+            <span class="countdown-label">时</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="minutes">--</span>
+            <span class="countdown-label">分</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="seconds">--</span>
+            <span class="countdown-label">秒</span>
+          </div>
+        </div>
+        <p class="countdown-target">目标日期：2026 年 6 月 7 日</p>
+      </div>
+    </section>
+
+    <!-- Letter -->
+    <section id="letter" class="section letter-section">
+      <div class="container">
+        <div class="letter-card">
+          <div class="letter-seal">加油</div>
+          <h2 class="letter-greeting">亲爱的思涵：</h2>
+          <div class="letter-body">
+            <p>高考不是终点，而是你十二年寒窗的一次精彩亮相。你走过的每一个清晨与深夜，翻过的每一页书，解过的每一道题，都已经悄悄写进了你的底气里。</p>
+            <p>考场上，请相信自己——<strong>你比想象中更强大</strong>。不必与他人比较，只需专注当下这一题、这一场、这一天。心态稳了，思路就清了。</p>
+            <p>无论结果如何，你努力的样子，已经足够耀眼。我们永远为你骄傲。</p>
+            <p class="letter-sign">—— 为你加油的人</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subjects -->
+    <section id="subjects" class="section subjects-section">
+      <div class="container">
+        <h2 class="section-title">各科加油卡</h2>
+        <p class="section-desc">每一科，都是你通往理想的拼图</p>
+        <div class="subjects-grid">
+          <article class="subject-card" data-subject="语文">
+            <div class="subject-icon">文</div>
+            <h3>语文</h3>
+            <p>腹有诗书，下笔如有神。愿你文思泉涌，字字生辉。</p>
+          </article>
+          <article class="subject-card" data-subject="数学">
+            <div class="subject-icon">数</div>
+            <h3>数学</h3>
+            <p>逻辑清晰，运算精准。每一道难题，都是成长的勋章。</p>
+          </article>
+          <article class="subject-card" data-subject="英语">
+            <div class="subject-icon">英</div>
+            <h3>英语</h3>
+            <p>词汇是你的翅膀，语法是你的罗盘。自信开口，从容作答。</p>
+          </article>
+          <article class="subject-card" data-subject="物理">
+            <div class="subject-icon">物</div>
+            <h3>物理</h3>
+            <p>洞悉规律，把握本质。公式在脑中，答案在笔下。</p>
+          </article>
+          <article class="subject-card" data-subject="化学">
+            <div class="subject-icon">化</div>
+            <h3>化学</h3>
+            <p>元素相生，反应自如。实验精神，考场同样闪耀。</p>
+          </article>
+          <article class="subject-card" data-subject="生物">
+            <div class="subject-icon">生</div>
+            <h3>生物</h3>
+            <p>生命奇妙，知识丰盈。细读题干，稳拿每一分。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tips -->
+    <section class="section tips-section">
+      <div class="container">
+        <h2 class="section-title">考前小贴士</h2>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <span class="tip-num">01</span>
+            <h3>规律作息</h3>
+            <p>考前几天保持与考试一致的作息，让大脑在最佳时段运转。</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">02</span>
+            <h3>清淡饮食</h3>
+            <p>避免生冷油腻，多喝水，保持身体最佳状态。</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">03</span>
+            <h3>带好证件</h3>
+            <p>身份证、准考证、2B 铅笔、橡皮、黑色签字笔，提前装好。</p>
+          </div>
+          <div class="tip-card">
+            <span class="tip-num">04</span>
+            <h3>深呼吸</h3>
+            <p>紧张时闭眼深呼吸三次，告诉自己：我准备充分了。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wishes Wall -->
+    <section id="wishes" class="section wishes-section">
+      <div class="container">
+        <h2 class="section-title">祝福墙</h2>
+        <p class="section-desc">写下你的祝福，为思涵集气</p>
+        <form class="wish-form" id="wishForm">
+          <input type="text" id="wishInput" placeholder="写下一句祝福吧…" maxlength="60" required>
+          <button type="submit" class="btn btn-primary">贴上祝福</button>
+        </form>
+        <div class="wishes-wall" id="wishesWall">
+          <div class="wish-note" style="--hue: 45">金榜题名，思涵必胜！</div>
+          <div class="wish-note" style="--hue: 200">笔锋所至，梦想开花 ✨</div>
+          <div class="wish-note" style="--hue: 320">你是最棒的，相信自己！</div>
+          <div class="wish-note" style="--hue: 140">沉着冷静，正常发挥就好</div>
+          <div class="wish-note" style="--hue: 280">十二年磨一剑，今朝试锋芒</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="section quote-section">
+      <blockquote class="big-quote">
+        <p>"追光的人，终会光芒万丈。"</p>
+        <cite>—— 献给居思涵</cite>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>居思涵 · 高考加油 · 2026</p>
+    <p class="footer-sub">愿你前程似锦，不负韶华</p>
+  </footer>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
